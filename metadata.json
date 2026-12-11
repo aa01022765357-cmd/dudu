@@ -1,0 +1,6 @@
+{
+  "name": "두더지 잡기",
+  "description": "30초 동안 구멍 9개에서 0.8초마다 나타나는 두더지를 잡는 단일 index.html 웹 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
